@@ -4,7 +4,7 @@ import {useState} from 'react';
 import {MotionConfig, motion} from 'motion/react';
 import {Check, Copy, CreditCard, ExternalLink, MessageCircle} from 'lucide-react';
 
-const GUMROAD_URL = 'https://ellaweb.gumroad.com/l/startup';
+const GUMROAD_URL = 'https://ilis.gumroad.com/l/krkjc';
 const WHATSAPP_NUMBER_INTL = '212601792116';
 const WHATSAPP_NUMBER_DISPLAY = '+212 6 01 79 21 16';
 const WHATSAPP_NUMBER_LOCAL = '06 01 79 21 16';
